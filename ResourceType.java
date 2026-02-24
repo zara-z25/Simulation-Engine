@@ -1,0 +1,15 @@
+package org.uob.a2.model;
+
+public enum ResourceType {
+    ORE,
+    METAL,
+    CREDITS,
+    WHEAT,
+    CORN,
+    EGGS,
+    WATER,
+    FEED,
+    APPLES,
+    APPLEPIE,
+    //KEEP THE ABOVE FOR TESTING BUT ADD YOUR OWN
+}
